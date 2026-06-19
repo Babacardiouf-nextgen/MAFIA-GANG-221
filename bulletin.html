@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bulletin de notes</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #555;
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background: #fafafa;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+.submit-row {
+    text-align: center;
+}
+
+button {
+    padding: 12px 28px;
+    background-color: #28a745;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.back {
+    background: gray;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+ <body>
+
+<div class="container">
+
+    <h1>Bulletin de notes</h1>
+
+    <!-- FORMULAIRE -->
+    <form action="welcom.html" method="get">
+
+        <div class="info-grid">
+
+            <div>
+                <label>Matricule</label>
+                <input type="text" name="matricule" required>
+            </div>
+
+            <div>
+                <label>Prénom</label>
+                <input type="text" name="prenom" required>
+            </div>
+
+            <div>
+                <label>Nom</label>
+                <input type="text" name="nom" required>
+            </div>
+
+            <div>
+                <label>Filière</label>
+                <input type="text" name="filiere" required>
+            </div>
+
+            <div>
+                <label>Niveau</label>
+                <select name="niveau" required>
+                    <option value="">Choisir</option>
+                    <option>1ère année</option>
+                    <option>2ème année</option>
+                    <option>3ème année</option>
+                    <option>4ème année</option>
+                    <option>5ème année</option>
+                </select>
+            </div>
+
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Module</th>
+                    <th>Devoir</th>
+                    <th>Examen</th>
+                    <th>Moyenne</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Maths</td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                </tr>
+
+                <tr>
+                    <td>Anglais</td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                </tr>
+
+                <tr>
+                    <td>Français</td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                </tr>
+
+                <tr>
+                    <td>Droit</td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                    <td><input type="number" min="0" max="20"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="submit-row">
+            <button type="submit">Valider</button>
+        </div>
+
+    </form>
+
+    <!-- RETOUR MENU -->
+    <a href="welcom.html">ik
+        <button type="button" class="back">Retour</button>
+    </a>
+
+</div>
+
+</body>
+</html>
